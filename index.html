@@ -49,6 +49,15 @@ details>summary{list-style:none;cursor:pointer} details>summary::-webkit-details
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 body{min-height:100vh}
+
+
+.in{flex:1 1 260px;min-width:0;height:56px;padding:0 22px;border-radius:999px;border:2px solid transparent;font:600 17px Nunito,system-ui,sans-serif;color:#0B1B33;background:#fff;outline:none}
+.in::placeholder{color:#5B6B82}
+.in:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid #FFD100;outline-offset:3px}
+button.btn{border:0;cursor:pointer;height:56px}
+.prose h2{font:800 26px/1.2 Nunito,system-ui,sans-serif;letter-spacing:-.01em;margin:40px 0 10px}
+.prose p,.prose li{font:400 18px/1.65 Nunito,system-ui,sans-serif;color:#0B1B33}
+.prose p{margin:0 0 14px}.prose ul{margin:0 0 14px;padding-left:22px}.prose li{margin:6px 0}
 </style>
 </head>
 <body>
@@ -59,7 +68,7 @@ body{min-height:100vh}
 <div style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px">
 <a href="#top" aria-label="Caryooo, home" style="display:flex;align-items:center;gap:12px"><img src="assets/caryooo-icon.svg" alt="" width="40" height="40" style="display:block;border-radius:10px"><img src="assets/caryooo-wordmark.svg" alt="Caryooo" width="92" height="26" style="display:block;height:26px;width:auto"></a>
 <nav class="navlinks" aria-label="Main" style="display:flex;gap:26px;align-items:center"><a class="nl" href="#why">Why Caryooo</a><a class="nl" href="#how">How it works</a><a class="nl" href="#features">Features</a><a class="nl" href="#privacy">Privacy</a><a class="nl" href="#faq">FAQ</a></nav>
-<span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#0B1B33;color:#fff;font:700 14px/1 Nunito,system-ui,sans-serif;white-space:nowrap">Coming soon</span>
+<a href="#early-access" style="display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:#0B1B33;color:#fff;font:700 14px/1 Nunito,system-ui,sans-serif;white-space:nowrap">Get early access</a>
 </div>
 </header>
 
@@ -73,7 +82,7 @@ body{min-height:100vh}
 <h1 style="font-family:Nunito,system-ui,sans-serif;font-weight:800;font-size:clamp(46px,7vw,84px);line-height:.98;letter-spacing:-.03em;margin:0;color:#0B1B33">Your car, <span style="color:#1E8CED">sorted.</span></h1>
 <p style="margin:0;max-width:540px;font:400 clamp(18px,2vw,22px)/1.55 Nunito,system-ui,sans-serif;color:#5B6B82">Caryooo tells you, in plain English, whether you're legal, whether you're safe, and what to do next. No jargon, no account, and nothing leaves your phone.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
-<a class="btn" href="#how" style="background:#0B6FD0;color:#fff">See how it works<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn" href="#early-access" style="background:#0B6FD0;color:#fff">Get early access<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <span style="font:700 16px/1.3 Nunito,system-ui,sans-serif;color:#5B6B82">Coming soon to iPhone and Android</span>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:8px;font:700 15px Nunito,system-ui,sans-serif;color:#0B1B33"><span style="display:flex;gap:8px;align-items:center"><span style="width:8px;height:8px;border-radius:50%;background:#34C759"></span>Plain English</span><span style="display:flex;gap:8px;align-items:center"><span style="width:8px;height:8px;border-radius:50%;background:#34C759"></span>No account</span><span style="display:flex;gap:8px;align-items:center"><span style="width:8px;height:8px;border-radius:50%;background:#34C759"></span>No ads</span><span style="display:flex;gap:8px;align-items:center"><span style="width:8px;height:8px;border-radius:50%;background:#34C759"></span>Built for UK drivers</span></div>
@@ -291,15 +300,21 @@ body{min-height:100vh}
 </section>
 
 <!-- FINAL CTA -->
-<section style="padding:0 24px 40px">
+<section id="early-access" style="padding:0 24px 40px">
 <div style="max-width:1200px;margin:0 auto;border-radius:40px;background:linear-gradient(#1E8CED,#075EE1);padding:88px clamp(24px,5vw,72px);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center">
 <div aria-hidden="true" style="position:absolute;left:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:26px solid rgba(255,255,255,.14)"></div>
 <div aria-hidden="true" style="position:absolute;right:-30px;bottom:-80px;width:260px;height:260px;border-radius:50%;border:26px solid #06DD78;opacity:.55"></div>
-<h2 style="font-family:Nunito,system-ui,sans-serif;font-weight:800;font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.03em;margin:0;color:#fff;position:relative">Your car, sorted.</h2>
-<p style="margin:0;max-width:560px;font:400 20px/1.55 Nunito,system-ui,sans-serif;color:#fff;position:relative">Legal, safe and one clear next step. Caryooo is coming soon to iPhone and Android.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;position:relative">
-<span style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:#fff;color:#0B1B33;font:800 17px/1 Nunito,system-ui,sans-serif">Coming soon · iPhone</span>
-<span style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:#0B1B33;color:#fff;font:800 17px/1 Nunito,system-ui,sans-serif">Coming soon · Android</span>
+<h2 style="font-family:Nunito,system-ui,sans-serif;font-weight:800;font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.03em;margin:0;color:#fff;position:relative">Get early access.</h2>
+<p style="margin:0;max-width:560px;font:400 20px/1.55 Nunito,system-ui,sans-serif;color:#fff;position:relative">Caryooo is coming soon to iPhone and Android. Leave your email and we'll let you know the moment it's ready.</p>
+<div style="position:relative;width:100%;display:flex;justify-content:center">
+<form action="https://app.kit.com/forms/10312883/subscriptions" method="post" style="position:relative;width:100%;max-width:620px;display:flex;flex-direction:column;gap:14px;align-items:stretch">
+<label for="ea-email" style="font:800 15px Nunito,system-ui,sans-serif;color:#fff;text-align:left;padding-left:6px">Your email address</label>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<input class="in" id="ea-email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>
+<button class="btn" type="submit" style="background:#0B1B33;color:#fff;justify-content:center">Get early access</button>
+</div>
+<p style="margin:0;font:400 14px/1.55 Nunito,system-ui,sans-serif;color:rgba(255,255,255,.92);text-align:left;padding-left:6px">We'll only email you about the Caryooo launch, and you can unsubscribe at any time. Read our <a href="https://caryooo.com/privacy/" style="color:#fff;text-decoration:underline">privacy policy</a>.</p>
+</form>
 </div>
 </div>
 </section>
@@ -312,7 +327,7 @@ body{min-height:100vh}
 <div style="display:flex;align-items:center;gap:12px"><img src="assets/caryooo-icon.svg" alt="" width="36" height="36" style="display:block;border-radius:9px"><img src="assets/caryooo-wordmark.svg" alt="Caryooo" width="85" height="24" style="display:block;height:24px;width:auto"></div>
 <p style="margin:0;font:400 14px/1.6 Nunito,system-ui,sans-serif;color:#5B6B82">Caryooo offers general best-practice suggestions only. It is not professional advice, comes with no guarantees, and always defers to your vehicle handbook and a qualified mechanic. Screens shown are illustrative.</p>
 </div>
-<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:8px 24px"><a class="nl" href="#why">Why Caryooo</a><a class="nl" href="#how">How it works</a><a class="nl" href="#features">Features</a><a class="nl" href="#privacy">Privacy</a><a class="nl" href="#faq">FAQ</a></nav>
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:8px 24px"><a class="nl" href="#why">Why Caryooo</a><a class="nl" href="#how">How it works</a><a class="nl" href="#features">Features</a><a class="nl" href="#faq">FAQ</a><a class="nl" href="privacy/">Privacy policy</a></nav>
 </div>
 <div style="max-width:1200px;margin:32px auto 0;padding-top:20px;border-top:1px solid #D5E2F3;font:400 14px Nunito,system-ui,sans-serif;color:#5B6B82">© 2026 Caryooo. Built for UK drivers.</div>
 </footer>
