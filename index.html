@@ -3,13 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Caryooo: your car, sorted</title>
-<meta name="description" content="Caryooo is plain-English car care for UK drivers. Am I legal? Am I safe? What should I do next? No account, no ads, your data stays on your phone.">
+<title>Caryooo: plain-English car care app for UK drivers</title>
+<meta name="description" content="Caryooo is a car care app for UK drivers who don't know cars. Track MOT, tax and insurance, follow guided checks, and get clear next steps. No account, no ads, private by design.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Caryooo">
+<meta name="keywords" content="car care app, car maintenance app UK, MOT reminder app, car tax reminder, car insurance reminder, car checks for beginners, warning light guide">
 <meta name="theme-color" content="#EDF5FF">
-<meta property="og:title" content="Caryooo: your car, sorted">
-<meta property="og:description" content="Plain-English car care for people who don't know cars. Legal, safe, and one clear next step.">
+<meta property="og:site_name" content="Caryooo">
+<meta property="og:locale" content="en_GB">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Caryooo: plain-English car care app for UK drivers">
+<meta property="og:description" content="Caryooo is a car care app for UK drivers who don't know cars. Track MOT, tax and insurance, follow guided checks, and get clear next steps. No account, no ads, private by design.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Caryooo: plain-English car care app for UK drivers">
+<meta name="twitter:description" content="Caryooo is a car care app for UK drivers who don't know cars. Track MOT, tax and insurance, follow guided checks, and get clear next steps. No account, no ads, private by design.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/caryooo-icon.svg">
+<link rel="preload" href="assets/fonts/Nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Nunito-400.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Caryooo", "alternateName": "Caryooo: your car, sorted", "description": "Plain-English car care for UK drivers. Track MOT, tax and insurance, follow guided car checks, and get clear help when something goes wrong. No account, no ads, data stays on your phone.", "applicationCategory": "UtilitiesApplication", "applicationSubCategory": "Car maintenance", "operatingSystem": "iOS, Android", "inLanguage": "en-GB", "countriesSupported": "GB", "featureList": ["MOT, tax and insurance status rings and reminders", "Guided car checks with pass, watch or fix verdicts", "Warning light and emergency guides in plain English", "Fuel log and MPG", "Cost report", "Service history and tyre tracking", "Document vault locked with Face ID or passcode", "Encrypted backup and restore"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to know anything about cars?", "acceptedAnswer": {"@type": "Answer", "text": "No. That is the point. Every check, warning light and emergency guide is written in plain English, with a short \"What's this?\" wherever a technical word can't be avoided."}}, {"@type": "Question", "name": "Is my information private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no account to create and no ads. Your records stay on your phone. On iPhone the only thing that can touch the network is iCloud sync, which is off until you turn it on. The Android app asks for no internet permission at all. Documents sit behind Face ID or your passcode, and backups can be encrypted with a password."}}, {"@type": "Question", "name": "Does Caryooo replace my mechanic or my MOT?", "acceptedAnswer": {"@type": "Answer", "text": "No. Caryooo gives general best-practice suggestions only. It is not professional advice, it comes with no guarantees, and it always defers to your vehicle handbook and a qualified mechanic. It helps you remember the dates and spot the easy things early."}}, {"@type": "Question", "name": "Which cars does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "Any car. Choose petrol, diesel, hybrid, electric or other, and Caryooo adjusts: fuel logs take litres or kWh, and charging at home or in public is tracked too."}}, {"@type": "Question", "name": "Does it look my car up from the registration?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. For now you enter the make, model and your MOT, tax and insurance dates yourself. A registration lookup is planned for a later release."}}, {"@type": "Question", "name": "When can I get it?", "acceptedAnswer": {"@type": "Answer", "text": "Caryooo is coming soon to iPhone and Android. There is no store listing yet."}}]}]</script>
 <style>
 @font-face{font-family:Nunito;font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/Nunito-400.woff2) format('woff2')}
 @font-face{font-family:Nunito;font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/Nunito-600.woff2) format('woff2')}
@@ -38,12 +50,13 @@ body{min-height:100vh}
 <!-- NAV -->
 <header style="position:sticky;top:0;z-index:20;background:rgba(237,245,255,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(11,27,51,.06)">
 <div style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px">
-<a href="#top" aria-label="Caryooo, home" style="display:flex;align-items:center;gap:12px"><img src="assets/caryooo-icon.svg" alt="" width="40" height="40" style="display:block;border-radius:10px"><img src="assets/caryooo-wordmark.svg" alt="Caryooo" height="26" style="display:block;height:26px;width:auto"></a>
+<a href="#top" aria-label="Caryooo, home" style="display:flex;align-items:center;gap:12px"><img src="assets/caryooo-icon.svg" alt="" width="40" height="40" style="display:block;border-radius:10px"><img src="assets/caryooo-wordmark.svg" alt="Caryooo" width="92" height="26" style="display:block;height:26px;width:auto"></a>
 <nav class="navlinks" aria-label="Main" style="display:flex;gap:26px;align-items:center"><a class="nl" href="#why">Why Caryooo</a><a class="nl" href="#how">How it works</a><a class="nl" href="#features">Features</a><a class="nl" href="#privacy">Privacy</a><a class="nl" href="#faq">FAQ</a></nav>
 <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#0B1B33;color:#fff;font:700 14px/1 Nunito,system-ui,sans-serif;white-space:nowrap">Coming soon</span>
 </div>
 </header>
 
+<main>
 <!-- HERO -->
 <section id="top" style="padding:72px 24px 40px">
 <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
@@ -284,11 +297,12 @@ body{min-height:100vh}
 </div>
 </section>
 
+</main>
 <!-- FOOTER -->
 <footer style="padding:48px 24px 56px">
 <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start">
 <div style="display:flex;flex-direction:column;gap:14px;max-width:560px">
-<div style="display:flex;align-items:center;gap:12px"><img src="assets/caryooo-icon.svg" alt="" width="36" height="36" style="display:block;border-radius:9px"><img src="assets/caryooo-wordmark.svg" alt="Caryooo" height="24" style="display:block;height:24px;width:auto"></div>
+<div style="display:flex;align-items:center;gap:12px"><img src="assets/caryooo-icon.svg" alt="" width="36" height="36" style="display:block;border-radius:9px"><img src="assets/caryooo-wordmark.svg" alt="Caryooo" width="85" height="24" style="display:block;height:24px;width:auto"></div>
 <p style="margin:0;font:400 14px/1.6 Nunito,system-ui,sans-serif;color:#5B6B82">Caryooo offers general best-practice suggestions only. It is not professional advice, comes with no guarantees, and always defers to your vehicle handbook and a qualified mechanic. Screens shown are illustrative.</p>
 </div>
 <nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:8px 24px"><a class="nl" href="#why">Why Caryooo</a><a class="nl" href="#how">How it works</a><a class="nl" href="#features">Features</a><a class="nl" href="#privacy">Privacy</a><a class="nl" href="#faq">FAQ</a></nav>
