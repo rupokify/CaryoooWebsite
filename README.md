@@ -1,25 +1,70 @@
-# Caryooo website
+<p align="center">
+  <img src="assets/caryooo-icon.svg" alt="Caryooo app icon" width="112" height="112">
+</p>
 
-One-page marketing site for Caryooo, the plain-English car-care app for UK drivers.
+<h1 align="center">Caryooo</h1>
 
-Static HTML and CSS only. No build step, no JavaScript, no external requests (fonts are self-hosted).
+<p align="center"><strong>Your car, sorted.</strong></p>
 
-## Publish with GitHub Pages
+<p align="center">
+  Plain-English car care for UK drivers who don't know (or want to know) much about cars.<br>
+  Coming soon to iPhone and Android.
+</p>
 
-1. Push this folder's contents to the root of your repo's `main` branch.
-2. In the repo go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
-4. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`.
+---
 
-All asset paths are relative, so it works under a project path as well as on a custom domain. `.nojekyll` is included so Pages serves the files as they are.
+## Three questions. Three plain answers.
 
-## Preview locally
+Most car apps give you a dashboard of data. Caryooo answers the only things a driver actually wants to know, then tells you what to do about it.
 
-    python3 -m http.server 8000
+| | |
+|---|---|
+| **Am I legal?** | Your MOT, tax and insurance dates become three rings that fill green, turn orange as a date nears, and show the days left. Caryooo reminds you before any of them run out. |
+| **Am I safe?** | Ten guided checks, from tyre pressures to engine oil, walk you through the job step by step and end with a plain verdict: **pass**, **watch** or **fix**. |
+| **What should I do next?** | The Today screen ranks the few things worth doing now: legal first, then safety, then care. Each one is tagged *Do it yourself*, *Ask a garage* or *Paperwork*. |
 
-then open http://localhost:8000.
+## Do it with me
 
-## Files
+Never checked your oil? Don't know what a tread gauge is? Caryooo talks you through each job one small step at a time, reads your answers and gives you a clear result. Where a technical word can't be avoided, a short "What's this?" explains it.
 
-- `index.html`: the whole page
-- `assets/`: logo, favicon and Nunito font files
+## Calm help when something goes wrong
+
+- A warning light comes on? A straight "Can I keep driving?" answer in plain English: stop, see a garage soon, or just information.
+- Step-by-step guides for a breakdown, a flat tyre, an accident, a car that won't start, and smoke or a burning smell.
+- One tap to your breakdown provider or insurer, to share your location, or to call 999.
+
+## Everything else, in one calm place
+
+- **Fuel log and MPG** for petrol, diesel, hybrid and electric (litres or kWh)
+- **Cost report** to see what your car really costs
+- **Service history** and **tyre tracking**
+- **Document vault** for your V5C, insurance and MOT papers, locked behind Face ID or your passcode
+- **Scan, don't type** to read receipts and documents on your phone
+- **Reminders that fit** your life, not a nagging schedule
+- **Backup and restore**, with optional password encryption
+
+## Private by design
+
+Caryooo doesn't need to know who you are.
+
+- No account to create, and no ads
+- Your records live on your phone
+- Photos and scans are read on your device and never uploaded
+- The Android app asks for no internet permission at all
+- On iPhone, iCloud sync is optional and off until you switch it on
+
+## Frequently asked
+
+**Do I need to know anything about cars?** No. That's the point.
+
+**Does it replace my mechanic or my MOT?** No. Caryooo gives general best-practice suggestions only. It is not professional advice, and it always defers to your vehicle handbook and a qualified mechanic. It helps you remember the dates and spot the easy things early.
+
+**Which cars does it work with?** Any car: petrol, diesel, hybrid, electric or other.
+
+**Does it look my car up from the registration?** Not yet. For now you enter the make, model and your dates yourself. A registration lookup is planned for a later release.
+
+**When can I get it?** Caryooo is coming soon to iPhone and Android. There is no store listing yet. Watch or star this repository to hear when it lands.
+
+---
+
+<p align="center"><sub>© 2026 Caryooo. Caryooo offers general best-practice suggestions only and comes with no guarantees.</sub></p>
