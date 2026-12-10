@@ -23,6 +23,16 @@ Most car apps give you a dashboard of data. Caryooo answers the only things a dr
 | **Am I safe?** | Ten guided checks, from tyre pressures to engine oil, walk you through the job step by step and end with a plain verdict: **pass**, **watch** or **fix**. |
 | **What should I do next?** | The Today screen ranks the few things worth doing now: legal first, then safety, then care. Each one is tagged *Do it yourself*, *Ask a garage* or *Paperwork*. |
 
+## Small checks now, fewer big bills later
+
+Most expensive car problems start small: low oil, worn tyres, a tired battery, a missed date. You don't need to know cars to catch them.
+
+- **Catch it while it's cheap.** Short guided checks take a few minutes and show you a worn tyre or low level early, while the fix is still simple.
+- **Never pay for forgetting.** MOT, tax and insurance reminders mean a date can't quietly slip past you.
+- **Walk into the garage informed.** Every result says whether to do it yourself or ask a garage, and your service history lives in one place.
+
+Regular care is the cheapest care. No app can promise to prevent a fault or guarantee savings, but Caryooo makes the little jobs easy to do and hard to forget.
+
 ## Do it with me
 
 Never checked your oil? Don't know what a tread gauge is? Caryooo talks you through each job one small step at a time, reads your answers and gives you a clear result. Where a technical word can't be avoided, a short "What's this?" explains it.
