@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Caryooo app icon"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E8CED"/><stop offset="1" stop-color="#075EE1"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0" r="0.75"><stop offset="0" stop-color="#38C1F8" stop-opacity="0.95"/><stop offset="1" stop-color="#38C1F8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06DD78"/><stop offset="1" stop-color="#32D292"/></linearGradient>
+</defs><rect width="1024" height="1024" rx="0" fill="url(#bg)"/><rect width="1024" height="1024" rx="0" fill="url(#glow)"/>
+  <g id="car" transform="translate(-22 -4) translate(512 505) scale(1.1) translate(-512 -505)">
+    <rect x="268" y="452" width="48" height="40" rx="14" fill="#FFFFFF"/>
+    <rect x="708" y="452" width="48" height="40" rx="14" fill="#FFFFFF"/>
+    <path d="M372 330 Q382 318 400 318 H624 Q642 318 652 330 L724 470 H300 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="30" stroke-linejoin="round"/>
+    <rect x="212" y="452" width="600" height="226" rx="76" fill="#FFFFFF"/>
+    <path d="M404 358 H620 L690 458 H334 Z" fill="#CFE5FB" stroke="#CFE5FB" stroke-width="14" stroke-linejoin="round"/>
+    <circle cx="326" cy="556" r="42" fill="#DCEBFA"/><circle cx="326" cy="556" r="24" fill="#FFFFFF"/>
+    <circle cx="698" cy="556" r="42" fill="#DCEBFA"/><circle cx="698" cy="556" r="24" fill="#FFFFFF"/>
+    <rect x="426" y="536" width="172" height="52" rx="26" fill="#DCEBFA"/>
+    <rect x="456" y="600" width="112" height="14" rx="7" fill="#DCEBFA"/>
+    <rect x="262" y="648" width="96" height="62" rx="26" fill="#CFE0F3"/>
+    <rect x="666" y="648" width="96" height="62" rx="26" fill="#CFE0F3"/>
+  </g>
+  <g id="check">
+    <circle cx="756" cy="742" r="128" fill="url(#g)" stroke="#FFFFFF" stroke-width="20"/>
+    <path d="M696 746 L742 792 L822 702" fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
