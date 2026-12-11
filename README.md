@@ -61,7 +61,6 @@ Caryooo doesn't need to know who you are.
 - Your records are kept on your phone, and we never receive them
 - Photos and scans are read on your device, not sent away for processing
 - The Android app makes no network connections and asks for no internet permission
-- On iPhone, iCloud sync is optional and off until you switch it on
 - Android Auto Backup and iPhone device backups can copy the app's data to your own Google or iCloud account backup
 - Backups you make in the app can be protected with a password
 
