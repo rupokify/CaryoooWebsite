@@ -51,7 +51,7 @@ Never checked your oil? Don't know what a tread gauge is? Caryooo talks you thro
 - **Document vault** for your V5C, insurance and MOT papers, protected on your phone by Face ID, fingerprint or your screen lock
 - **Scan, don't type** to read receipts and documents on your phone
 - **Reminders that fit** your life, not a nagging schedule
-- **Backup and restore**, with optional password protection
+- **Backup and restore**, with password protection
 
 ## Private by design
 
@@ -61,8 +61,8 @@ Caryooo doesn't need to know who you are.
 - Your records are kept on your phone, and we never receive them
 - Photos and scans are read on your device, not sent away for processing
 - The Android app makes no network connections and asks for no internet permission
-- Android Auto Backup and iPhone device backups can copy the app's data to your own Google or iCloud account backup
-- Backups you make in the app can be protected with a password
+- To move to a new phone, use the app's own backup file. Keep the file and its password safe.
+- Backups you make in the app are protected by a password you choose. We cannot recover it, so keep it safe.
 
 ## Frequently asked
 
