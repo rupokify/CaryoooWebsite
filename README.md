@@ -48,20 +48,22 @@ Never checked your oil? Don't know what a tread gauge is? Caryooo talks you thro
 - **Fuel log and MPG** for petrol, diesel, hybrid and electric (litres or kWh)
 - **Cost report** to see what your car really costs
 - **Service history** and **tyre tracking**
-- **Document vault** for your V5C, insurance and MOT papers, locked behind Face ID or your passcode
+- **Document vault** for your V5C, insurance and MOT papers, protected on your phone by Face ID, fingerprint or your screen lock
 - **Scan, don't type** to read receipts and documents on your phone
 - **Reminders that fit** your life, not a nagging schedule
-- **Backup and restore**, with optional password encryption
+- **Backup and restore**, with optional password protection
 
 ## Private by design
 
 Caryooo doesn't need to know who you are.
 
 - No account to create, and no ads
-- Your records live on your phone
-- Photos and scans are read on your device and never uploaded
-- The Android app asks for no internet permission at all
+- Your records are kept on your phone, and we never receive them
+- Photos and scans are read on your device, not sent away for processing
+- The Android app makes no network connections and asks for no internet permission
 - On iPhone, iCloud sync is optional and off until you switch it on
+- Android Auto Backup and iPhone device backups can copy the app's data to your own Google or iCloud account backup
+- Backups you make in the app can be protected with a password
 
 ## Frequently asked
 
